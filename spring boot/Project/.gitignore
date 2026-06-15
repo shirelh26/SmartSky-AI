@@ -1,0 +1,7 @@
+**/target/
+**/node_modules/
+.class
+.vscode/
+.idea/
+*.local
+bin/
